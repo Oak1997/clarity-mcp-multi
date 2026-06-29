@@ -1,0 +1,46 @@
+{
+  "name": "clarity-mcp-multi",
+  "version": "0.1.0",
+  "description": "MCP proxy that adds per-client token routing on top of Microsoft's official Clarity MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mattia Quercioli",
+  "homepage": "https://github.com/Oak1997/clarity-mcp-multi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oak1997/clarity-mcp-multi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Oak1997/clarity-mcp-multi/issues"
+  },
+  "bin": {
+    "clarity-mcp-multi": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "microsoft-clarity",
+    "clarity",
+    "multi-tenant",
+    "proxy"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
